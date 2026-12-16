@@ -8,7 +8,7 @@ early 2026 I've been shipping production software with AI coding tools.
 ### What I'm building
 
 **[Roost](https://roost.directory)** is a parent directory for K-12 schools. It's live
-at 7 paying schools in Lake Oswego, with about 2,800 families on web, iOS and Android.
+at 7 paying schools in Lake Oswego, with about 2,400 families on web, iOS and Android.
 I built it solo: the Postgres data model and row-level security, the Next.js app, and
 the native apps. The code is private because it's a business holding families' data.
 Most of the activity on my contribution graph is Roost.
